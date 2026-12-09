@@ -1,0 +1,5 @@
+openai
+pydantic
+python-jobspy
+requests
+beautifulsoup4
